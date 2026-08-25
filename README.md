@@ -54,19 +54,25 @@ laptop-price-prediction/
 └── README.md
 ```
 
-## ⚙️ Cara Menjalankan
+## ⚙️ Cara Menjalankan Project
 
-```bash
-# 1. Clone repo
-git clone https://github.com/eff1809/DatSciProject_FinalProject_Digital-Skola_Laptop-Price-Prediction.git
-cd DatSciProject_FinalProject_Digital-Skola_Laptop-Price-Prediction
+Project ini disusun dalam format Jupyter Notebook dan dapat dijalankan dengan sangat mudah tanpa perlu melakukan instalasi *library* atau *environment* di komputer lokal. Kamu bisa mengeksekusinya secara langsung menggunakan **Google Colab**. Berikut adalah langkah-langkahnya:
 
-# 2. Install dependencies
-pip install -r requirements.txt
+**1. Unduh File Notebook (.ipynb)**
+* Buka repositori GitHub project ini.
+* Cari dan klik file utama notebook, yaitu `Laptop_Price_Prediction.ipynb` (atau sesuaikan dengan nama file finalmu).
+* Klik tombol **Download raw file** (ikon panah ke bawah di sudut kanan atas area kode) untuk mengunduh dan menyimpan file tersebut ke perangkatmu.
 
-# 3. Jalankan notebook
-jupyter notebook Laptop_Price_Prediction.ipynb
-```
+**2. Buka di Google Colab**
+* Buka browser dan akses [Google Colab](https://colab.research.google.com/).
+* Pastikan kamu sudah masuk (login) menggunakan akun Google.
+* Pada jendela *pop-up* yang muncul, pilih tab **Upload** (Unggah).
+* Klik **Browse** dan pilih file `.ipynb` yang baru saja kamu unduh pada Langkah 1.
+
+**3. Jalankan File di Colab (Run)**
+* Setelah notebook terbuka, hubungkan ke server Google dengan mengklik tombol **Connect** (Hubungkan) di sudut kanan atas layar.
+* Untuk mengeksekusi seluruh *pipeline* data *science* dari awal hingga akhir secara otomatis, klik menu **Runtime** di bilah navigasi atas, lalu pilih **Run all** (Jalankan semua).
+* **Alternatif:** Jika kamu ingin membaca dan memahami prosesnya secara bertahap, kamu bisa menjalankan kode blok per blok (per *cell*) dengan mengklik ikon **Play** di sebelah kiri setiap *cell* atau menekan tombol `Shift + Enter` pada *keyboard*.
 
 ## ⚠️ Limitations
 
